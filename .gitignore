@@ -1,0 +1,15 @@
+# Python bytecode
+**/__pycache__/
+*.pyc
+
+# Local data (Optional: if you want to generate it fresh on the other machine)
+landing_zone/*.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Airflow logs and temp files
+logs/
+airflow.db
+airflow.cfg

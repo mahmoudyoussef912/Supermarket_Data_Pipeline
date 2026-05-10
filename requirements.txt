@@ -1,0 +1,17 @@
+# --- Core Data Processing ---
+pandas==1.3.5
+numpy==1.21.6
+
+# --- Database & Connectors ---
+# Note: Snowflake connector for Spark is handled via JARS, 
+# but these are needed if you run local python tests.
+snowflake-connector-python==2.7.9
+snowflake-sqlalchemy==1.2.4
+
+# --- Orchestration (Local Testing) ---
+# Most airflow libs are pre-installed in the docker image
+apache-airflow==2.7.1
+
+# --- Utilities ---
+python-dateutil==2.8.2
+pytz==2022.1
